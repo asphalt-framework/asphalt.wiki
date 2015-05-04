@@ -43,7 +43,7 @@ name of a method, you need to keep the old name around as an alias for the new o
 MAJOR version bump. The alias **must** emit a `DeprecationWarning`_ indicating that the developer
 should use the renamed one.
 
-**NOTE:** The above rules only apply to the _documented_ API. Changes to the internal API are allowed at any point.
+**NOTE:** The above rules only apply to the *documented* API. Changes to the internal API are allowed at any point.
 
 Version control
 ---------------
