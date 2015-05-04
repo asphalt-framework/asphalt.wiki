@@ -120,6 +120,8 @@ source tarball and a wheel. It is **recommended** to use the `twine`_ tool for t
 projects that produce platform specific binary wheels, it is **recommended** to provide wheels for
 both Windows (32 and 64 bit) and Mac OS X, for all supported Python versions.
 
+For more information on packaging and distribution, see the `Python packaging guide`_.
+
 .. _semantic versioning: http://semver.org/
 .. _flake8: http://flake8.readthedocs.org/en/latest/
 .. _Tox: https://tox.readthedocs.org/en/latest/
@@ -133,3 +135,4 @@ both Windows (32 and 64 bit) and Mac OS X, for all supported Python versions.
 .. _Sphinx: http://sphinx-doc.org/
 .. _ReadTheDocs: https://readthedocs.org/
 .. _twine: https://pypi.python.org/pypi/twine
+.. _Python packaging guide: https://packaging.python.org/en/latest/index.html
