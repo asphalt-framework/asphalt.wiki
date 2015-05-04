@@ -1,0 +1,14 @@
+The following is a list of officially recognized extensions that conform to the requirements listed on the `Developer Guide`_.
+
+=================== ==============================================================
+Name                Description
+=================== ==============================================================
+asphalt-apscheduler APScheduler integration
+asphalt-mailer      E-mail sending service
+asphalt-mongodb     MongoDB integration
+asphalt-py4j        Py4J integration
+asphalt-redis       Redis integration
+asphalt-sqlalchemy  SQLAlchemy integration
+=================== ==============================================================
+
+.. _Developer Guide: Developer-guide
