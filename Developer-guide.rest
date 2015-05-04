@@ -1,6 +1,3 @@
-Developer Guide
-===============
-
 In order to get your extension or application type added to the relevant official list on the
 Asphalt wiki, the library developer is required fulfill the requirements described in this guide
 to the letter. This seems like a harsh requirement but it establishes strict quality guarantees
