@@ -102,9 +102,11 @@ The setup.py file should declare at least the following:
 * author name
 * short and long descriptions
 * classifiers:
+
   * development status (production/beta/alpha)
   * license
   * supported Python versions (including ``Programming Language :: Python :: 3``)
+
 * install dependencies (including Asphalt core (``asphalt``))
 
 When declaring the dependency to Asphalt libraries, they should be restricted to only the major
