@@ -7,7 +7,7 @@ Project name
 ------------
 
 The library **must** conform to the naming convention of "asphalt-foo" where "foo" is a lowercase name
-for this specific library.
+for this specific library. If you project provides a plugin for an extension or application type, use a name like "asphalt-foo-bar" where "foo" is the library you're extending and "bar" is the name of your extension.
 
 Versioning
 ----------
