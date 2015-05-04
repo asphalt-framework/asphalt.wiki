@@ -23,19 +23,19 @@ considered a break of the API and requires a MAJOR version bump.
 
 Changes that require a bump in the MAJOR version:
 
- * renaming or removing packages, modules, classes, functions, methods or attributes
- * renaming or removing function/method parameters
- * narrowing the accepted input types for function/method parameters
-   (e.g. ``OrderectDict`` ⟶ ``dict``)
- * broadening the return types of functions/methods (e.g. ``dict`` ⟶ ``OrderedDict``
+* renaming or removing packages, modules, classes, functions, methods or attributes
+* renaming or removing function/method parameters
+* narrowing the accepted input types for function/method parameters
+  (e.g. ``OrderectDict`` ⟶ ``dict``)
+* broadening the return types of functions/methods (e.g. ``dict`` ⟶ ``OrderedDict``
 
 Changes that require a bump in the MINOR version:
 
- * adding new packages, modules, module variables, classes, class/instance attributes, or functions
- * adding new *optional* arguments to a function/method
-   (adding mandatory ones require a MAJOR version bump)
- * making existing parameters optional
- * broadening the accepted input types for function/method parameters
+* adding new packages, modules, module variables, classes, class/instance attributes, or functions
+* adding new *optional* arguments to a function/method
+  (adding mandatory ones require a MAJOR version bump)
+* making existing parameters optional
+* broadening the accepted input types for function/method parameters
 
 Only bug fixes are permitted when bumping the PATCH version. No changes in the API or semantics are
 allowed, *unless* there is a clear error, such as a typo. For example, if there was a typo in the
@@ -43,8 +43,7 @@ name of a method, you need to keep the old name around as an alias for the new o
 MAJOR version bump. The alias **must** emit a `DeprecationWarning`_ indicating that the developer
 should use the renamed one.
 
-.. note:: The above rules only apply to the _documented_ API.
-          Changes to the internal API are allowed at any point.
+**NOTE:** The above rules only apply to the _documented_ API. Changes to the internal API are allowed at any point.
 
 Version control
 ---------------
@@ -92,10 +91,10 @@ Packaging and publishing
 
 The source distribution must contain at least the following files in the root:
 
- * setup.py
- * tox.ini
- * LICENSE.txt
- * version control ignore file (.gitignore, .hgignore or similar)
+* setup.py
+* tox.ini
+* LICENSE.txt
+* version control ignore file (.gitignore, .hgignore or similar)
 
 The setup.py file should declare at least the following:
 
