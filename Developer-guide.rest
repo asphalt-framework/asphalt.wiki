@@ -1,6 +1,5 @@
 In order to get your extension or application type added to the relevant official list on the
-Asphalt wiki, the library developer is required fulfill the requirements described in this guide
-to the letter. This seems like a harsh requirement but it establishes strict quality guarantees
+Asphalt wiki, the library developer is required fulfill the requirements described in this guide. This seems like a harsh requirement but it establishes strict quality guarantees
 that make the life of application developers easier (which is the whole point of this thing anyway).
 
 Project name
@@ -61,6 +60,11 @@ All of the library code, including command line scripts and tests, ***must*** ad
 coding conventions. The extended 100 column limit applies. The code base **must** pass a `flake8`_
 run with the ``max-line-length = 100`` option set. The same line length limit applies to the
 documentation.
+
+Interfaces
+----------
+
+Respect the interfaces. If a parameter has been annotated to take values of a certain type, don't try to use properties or methods beyond what that class declares. Conversely, add type hints to all of your code. Use the @typechecked decorator in all code that is not performance critical. Declare your own interface classes when applicable.
 
 Writing tests
 -------------
