@@ -56,7 +56,7 @@ documentation and **must** be present on the PyPI page.
 Code style
 ----------
 
-All of the library code, including command line scripts and tests, ***must*** adhere to the :pep:`8`
+All of the library code, including command line scripts and tests, **must** adhere to the :pep:`8`
 coding conventions. The extended 100 column limit applies. The code base **must** pass a `flake8`_
 run with the ``max-line-length = 100`` option set. The same line length limit applies to the
 documentation.
