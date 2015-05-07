@@ -79,7 +79,7 @@ library depends on.
 Documentation
 -------------
 
-Extensions **must** provide, at minimum, a basic README.rst describing the purpose of the extension,
+Extensions **must** provide, at minimum, a basic README describing the purpose of the extension,
 its allowed configuration options and default values and minimal usage examples for major use cases.
 It is **recommended** to use `reStructuredText`_ as the documentation format.
 
