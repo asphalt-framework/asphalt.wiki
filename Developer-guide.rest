@@ -69,8 +69,7 @@ Respect the interfaces. If a parameter has been annotated to take values of a ce
 Writing tests
 -------------
 
-The library **must** have a meaningful test suite. It is recommended, but not required, to use
-`py.test`_ as the test runner.
+The library **must** have a meaningful test suite.
 The library **must** provide a `Tox`_ configuration. The test suite is allowed to depend on a
 particular test runner.
 It is recommended, but not required, to use `py.test`_ as the test runner.
