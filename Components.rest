@@ -21,5 +21,6 @@ asphalt-web           Web framework
 .. _APScheduler: http://apscheduler.readthedocs.org/en/latest/
 .. _MongoDB: https://www.mongodb.org/
 .. _Py4J: https://www.py4j.org/
+.. _Redis: http://redis.io/
 .. _SQLAlchemy: http://www.sqlalchemy.org/
 .. _StatsD: https://github.com/etsy/statsd
