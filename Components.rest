@@ -14,6 +14,7 @@ asphalt-serialization Serialization (JSON/Msgpack etc.) support
 asphalt-sqlalchemy    `SQLAlchemy`_ integration
 asphalt-statsd        `StatsD`_ integration
 asphalt-templating    Integration with templating engines
+asphalt-wamp          `WAMP`_ client/server 
 asphalt-web           Web framework
 ===================== ==============================================================
 
@@ -24,3 +25,4 @@ asphalt-web           Web framework
 .. _Redis: http://redis.io/
 .. _SQLAlchemy: http://www.sqlalchemy.org/
 .. _StatsD: https://github.com/etsy/statsd
+.. _WAMP: http://wamp.ws/
