@@ -1,12 +1,10 @@
-In order to get your extension or application type added to the relevant official list on the
-Asphalt wiki, the library developer is required fulfill the requirements described in this guide. This seems like a harsh requirement but it establishes strict quality guarantees
-that make the life of application developers easier (which is the whole point of this thing anyway).
+In order to get your component added to the relevant official list on the Asphalt wiki, the library developer is required fulfill the requirements described in this guide. This seems like a harsh requirement but it establishes strict quality guarantees that make the life of application developers easier (which is the whole point of this thing anyway).
 
 Project name
 ------------
 
 The library **must** conform to the naming convention of "asphalt-foo" where "foo" is a lowercase name
-for this specific library. If you project provides a plugin for an extension or application type, use a name like "asphalt-foo-bar" where "foo" is the library you're extending and "bar" is the name of your extension.
+for this specific library. If you project provides a plugin for an extension or application type, use a name like "asphalt-foo-bar" where "foo" is the library you're extending and "bar" is the name of your component.
 
 Versioning
 ----------
@@ -57,14 +55,9 @@ Code style
 ----------
 
 All of the library code, including command line scripts and tests, **must** adhere to the :pep:`8`
-coding conventions. The extended 100 column limit applies. The code base **must** pass a `flake8`_
-run with the ``max-line-length = 100`` option set. The same line length limit applies to the
+coding conventions. The extended 99 column limit applies. The code base **must** pass a `flake8`_
+run with the ``max-line-length = 99`` option set. The same line length limit applies to the
 documentation.
-
-Interfaces
-----------
-
-Respect the interfaces. If a parameter has been annotated to take values of a certain type, don't try to use properties or methods beyond what that class declares. Conversely, add type hints to all of your code. Use the @typechecked decorator in all code that is not performance critical. Declare your own interface classes when applicable.
 
 Writing tests
 -------------
