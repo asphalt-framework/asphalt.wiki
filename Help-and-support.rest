@@ -5,6 +5,7 @@ If you still need help, here are some ways you can get assistance:
   * `StackOverflow`_: Tag your questions with ``asphalt``
 
 .. _main project: http://asphalt.readthedocs.org/
+.. _Freenode IRC: https://freenode.net/
 .. _#asphalt: https://webchat.freenode.net/?channels=#asphalt
 .. _StackOverflow: http://stackoverflow.com/questions/tagged/asphalt
 
