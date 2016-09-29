@@ -15,19 +15,20 @@ If there is a conflict between the aforementioned document and this chapter, thi
 chapter is to be considered authoritative.
 
 If a new version breaks the API, the MAJOR version number **must** be incremented.
-As a rule of thumb, if your changes potentially cause existing code to stop working, it is
-considered a break of the API and requires a MAJOR version bump.
+As a rule of thumb, if your changes potentially cause existing code (that relies on the public API)
+to stop working, it is considered a break of the API and requires a MAJOR version bump.
 
 Changes that require a bump in the MAJOR version:
 
-* renaming or removing packages, modules, classes, functions, methods or attributes
+* removing packages, modules, classes, functions, methods or attributes
 * renaming or removing function/method parameters
 * narrowing the accepted input types for function/method parameters
-  (e.g. ``OrderectDict`` ⟶ ``dict``)
-* broadening the return types of functions/methods (e.g. ``dict`` ⟶ ``OrderedDict``
+  (e.g. ``dict`` ⟶ ``OrderedDict``)
+* broadening the return types of functions/methods (e.g. ``OrderedDict`` ⟶ ``dict``)
 
 Changes that require a bump in the MINOR version:
 
+* renaming packages, modules, classes, functions, methods or attributes (requires an alias to be left in place which emits a `DeprecationWarning`_ if possible)
 * adding new packages, modules, module variables, classes, class/instance attributes, or functions
 * adding new *optional* arguments to a function/method
   (adding mandatory ones require a MAJOR version bump)
@@ -89,7 +90,7 @@ The source distribution must contain at least the following files in the root:
 
 * setup.py
 * tox.ini
-* LICENSE.txt
+* LICENSE
 * version control ignore file (.gitignore, .hgignore or similar)
 
 The setup.py file should declare at least the following:
@@ -113,8 +114,13 @@ establishing compatibility guarantees may sometimes be impossible.
 
 When publishing a new release on the Python Package Index, the developer **must** upload both a
 source tarball and a wheel. It is **recommended** to use the `twine`_ tool for this purpose. For
-projects that produce platform specific binary wheels, it is **recommended** to provide wheels for
-both Windows (32 and 64 bit) and Mac OS X, for all supported Python versions.
+projects that produce platform specific binary wheels, it is **recommended** to provide wheels for:
+
+* Linux (manylinux1)
+* Windows (32 and 64 bit)
+* macOS (at least for the commonly deployed versions at the time)
+
+...for all supported Python versions.
 
 For more information on packaging and distribution, see the `Python packaging guide`_.
 
