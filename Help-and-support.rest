@@ -2,14 +2,10 @@ Before asking for help, make sure you've checked the documentation of the `core 
 
 If you still need help, here are some ways you can get assistance:
   * `Gitter`_
-  * `Freenode IRC`_: `#asphalt`_
   * `StackOverflow`_: tag your questions with ``asphalt``
 
-When asking for help on IRC, don't ask to ask – just ask your question and wait for someone to answer it.
 Be patient because sometimes it can take a long time (sometimes many hours) for anyone knowledgeable to see your question. Don't send people private messages without prior consent.
 
 .. _core project: http://asphalt.readthedocs.org/
 .. _Gitter: https://gitter.im/asphalt-framework/Lobby
-.. _Freenode IRC: https://freenode.net/
-.. _#asphalt: https://webchat.freenode.net/?channels=#asphalt
 .. _StackOverflow: http://stackoverflow.com/questions/tagged/asphalt
