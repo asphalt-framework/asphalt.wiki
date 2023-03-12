@@ -88,12 +88,11 @@ Packaging and publishing
 
 The source distribution must contain at least the following files in the root:
 
-* setup.py
-* tox.ini
+* pyproject.toml
 * LICENSE
 * version control ignore file (.gitignore, .hgignore or similar)
 
-The setup.py file should declare at least the following:
+The project metadata should contain at least the following information:
 
 * project name and version
 * author name
@@ -116,7 +115,7 @@ When publishing a new release on the Python Package Index, the developer **must*
 source tarball and a wheel. It is **recommended** to use the `twine`_ tool for this purpose. For
 projects that produce platform specific binary wheels, it is **recommended** to provide wheels for:
 
-* Linux (manylinux1)
+* Linux (manylinux2014 or later)
 * Windows (32 and 64 bit)
 * macOS (at least for the commonly deployed versions at the time)
 
