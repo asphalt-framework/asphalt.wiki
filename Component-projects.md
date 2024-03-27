@@ -14,6 +14,6 @@ The values on the "supported async back-ends" column have the following meanings
 |asphalt-redis|Redis client|asyncio||
 |asphalt-py4j|Run Java code from Python|agnostic||
 |asphalt-serialization|Template rendering support|agnostic||
-|asphalt-sqlalchemy|MongoDB client (via motor)|asyncio|Synchronous drivers work on Trio|
+|asphalt-sqlalchemy|SQLAlchemy client for relational databases|asyncio|Synchronous drivers work on Trio|
 |asphalt-templating|Template rendering support|agnostic||
 |asphalt-web|Web application support|asyncio + trio|aiohttp and Django only work with asyncio|
