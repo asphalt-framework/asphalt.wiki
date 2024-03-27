@@ -8,12 +8,12 @@ The values on the "supported async back-ends" column have the following meanings
 
 |Name|Description|Supported async back-ends|Notes|
 |---|---|---|---|
-|asphalt-exceptions|Support for reporting exceptions to 3rd party services|agnostic||
-|asphalt-mailer|Email sending support|asyncio|The "mock" mailer works on Trio|
-|asphalt-mongodb|MongoDB client (via motor)|asyncio||
-|asphalt-redis|Redis client|asyncio||
-|asphalt-py4j|Run Java code from Python|agnostic||
-|asphalt-serialization|Serialization support (pickle, JSON, etc.)|agnostic||
-|asphalt-sqlalchemy|SQLAlchemy client for relational databases|asyncio|Synchronous drivers work on Trio|
-|asphalt-templating|Template rendering (Jinja2, Mako, etc.) support|agnostic||
-|asphalt-web|Web application support|asyncio + trio|aiohttp and Django only work with asyncio|
+|[asphalt-exceptions](https://github.com/asphalt-framework/asphalt-exceptions)|Support for reporting exceptions to 3rd party services|agnostic||
+|[asphalt-mailer](https://github.com/asphalt-framework/asphalt-mailer)|Email sending support|asyncio|The "mock" mailer works on Trio|
+|[asphalt-mongodb](https://github.com/asphalt-framework/asphalt-mongodb)|MongoDB client (via motor)|asyncio||
+|[asphalt-redis](https://github.com/asphalt-framework/asphalt-redis)|Redis client|asyncio||
+|[asphalt-py4j](https://github.com/asphalt-framework/asphalt-py4j)|Run Java code from Python|agnostic||
+|[asphalt-serialization](https://github.com/asphalt-framework/asphalt-serialization)|Serialization support (pickle, JSON, etc.)|agnostic||
+|[asphalt-sqlalchemy](https://github.com/asphalt-framework/asphalt-sqlalchemy)|SQLAlchemy client for relational databases|asyncio|Synchronous drivers work on Trio|
+|[asphalt-templating](https://github.com/asphalt-framework/asphalt-templating)|Template rendering (Jinja2, Mako, etc.) support|agnostic||
+|[asphalt-web](https://github.com/asphalt-framework/asphalt-web)|Web application support|asyncio + trio|aiohttp and Django only work with asyncio|
