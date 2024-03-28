@@ -9,7 +9,7 @@ The values on the "supported async back-ends" column have the following meanings
 |Name|Description|Supported async back-ends|Notes|
 |---|---|---|---|
 |[asphalt-exceptions](https://github.com/asphalt-framework/asphalt-exceptions)|Support for reporting exceptions to 3rd party services|agnostic||
-|[asphalt-mailer](https://github.com/asphalt-framework/asphalt-mailer)|Email sending support|asyncio|The "mock" mailer works on Trio|
+|[asphalt-mailer](https://github.com/asphalt-framework/asphalt-mailer)|Email sending support|asyncio|The "mock" and "sendmail" mailers work on Trio|
 |[asphalt-mongodb](https://github.com/asphalt-framework/asphalt-mongodb)|MongoDB client (via motor)|asyncio||
 |[asphalt-redis](https://github.com/asphalt-framework/asphalt-redis)|Redis client|asyncio||
 |[asphalt-py4j](https://github.com/asphalt-framework/asphalt-py4j)|Run Java code from Python|agnostic||
