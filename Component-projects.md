@@ -4,7 +4,7 @@ The values on the "supported async back-ends" column have the following meanings
 
 * agnostic: no async code, works on any back-end
 * asyncio: asyncio only
-* asyncio + trio: works on asyncio and trio both
+* asyncio + trio: works on asyncio and Trio both
 
 |Name|Description|Upstream libraries|Supported async back-ends|Notes|
 |---|---|---|---|---|
